@@ -1,3 +1,5 @@
+<p align="center"><img src="tana-lab-logo.png" width="120" alt="TaNa Lab"></p>
+
 # I'm Tarek
 
 I make little apps that fix stuff that annoys me.
