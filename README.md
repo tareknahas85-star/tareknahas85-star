@@ -19,8 +19,8 @@ I run **TaNa Lab**, where I build free tools with public source code for everyda
 
 | Project | What it does | Links |
 |:---:|---|---|
-| <img src="assets/icons/nerve.png" width="48" alt=""><br>[**Nerve**](https://github.com/tareknahas85-star/Nerve) | AI studio for Windows and Linux: chat, images, video, audio and full projects in one place. It uses free models and your own accounts before any paid key. Free for non-commercial use. | [Download](https://github.com/tareknahas85-star/Nerve/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLOkqkpyhDN_E) |
 | <img src="assets/icons/alto-ai.png" width="48" alt=""><br>[**Alto AI**](https://github.com/tareknahas85-star/alto-ai) | AI agent for Windows and Ubuntu. It plans the work, does it, checks the result, and asks you before anything sensitive. | [Download](https://github.com/tareknahas85-star/alto-ai/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLYxfE-BY1WZ8) |
+| <img src="assets/icons/nerve.png" width="48" alt=""><br>[**Nerve**](https://github.com/tareknahas85-star/Nerve) | AI studio for Windows and Linux: chat, images, video, audio and full projects in one place. It uses free models and your own accounts before any paid key. Free for non-commercial use. | [Download](https://github.com/tareknahas85-star/Nerve/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLOkqkpyhDN_E) |
 | <img src="assets/icons/picsense.png" width="48" alt=""><br>[**PicSense**](https://github.com/tareknahas85-star/PicSense) | Photo sorting for Windows. Gemini suggests what to keep, duplicates are found on your own PC, and nothing is deleted without your OK. | [Download](https://github.com/tareknahas85-star/PicSense/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLJ5bt89YPtHk) |
 
 ### Android apps
@@ -37,8 +37,8 @@ I run **TaNa Lab**, where I build free tools with public source code for everyda
 
 | Project | What it does | Links |
 |:---:|---|---|
-| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | A full Ubuntu computer on a 128GB SD card. Boots on almost any PC and keeps your files encrypted. | [Download](https://github.com/tareknahas85-star/Osborne-OS/releases)<br>[Video](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
 | <img src="assets/icons/vixen-os.png" width="48" alt=""><br>[**Vixen OS**](https://github.com/tareknahas85-star/Vixen-OS) | Debian 13 on a USB stick, with a fox assistant that runs the system through Gemini and one-click rollback if something breaks. | [Download](https://github.com/tareknahas85-star/Vixen-OS/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLerwK-nUUMSI) |
+| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | A full Ubuntu computer on a 128GB SD card. Boots on almost any PC and keeps your files encrypted. | [Download](https://github.com/tareknahas85-star/Osborne-OS/releases)<br>[Video](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
 
 ### Say hi
 
@@ -59,8 +59,8 @@ I run **TaNa Lab**, where I build free tools with public source code for everyda
 
 | المشروع | شو بيعمل | الروابط |
 |:---:|---|---|
-| <img src="assets/icons/nerve.png" width="48" alt=""><br>[**Nerve**](https://github.com/tareknahas85-star/Nerve) | استوديو ذكاء اصطناعي لويندوز ولينكس: محادثة وصور وفيديو وصوت ومشاريع كاملة بمكان واحد. بيستعمل المجاني وحساباتك قبل أي مفتاح مدفوع. مجاني للاستخدام غير التجاري. | [تحميل](https://github.com/tareknahas85-star/Nerve/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLOkqkpyhDN_E) |
 | <img src="assets/icons/alto-ai.png" width="48" alt=""><br>[**Alto AI**](https://github.com/tareknahas85-star/alto-ai) | وكيل ذكي لويندوز وأوبونتو: بيخطط، بينفّذ، بيفحص النتيجة، وبيسألك قبل أي شي حساس. | [تحميل](https://github.com/tareknahas85-star/alto-ai/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLYxfE-BY1WZ8) |
+| <img src="assets/icons/nerve.png" width="48" alt=""><br>[**Nerve**](https://github.com/tareknahas85-star/Nerve) | استوديو ذكاء اصطناعي لويندوز ولينكس: محادثة وصور وفيديو وصوت ومشاريع كاملة بمكان واحد. بيستعمل المجاني وحساباتك قبل أي مفتاح مدفوع. مجاني للاستخدام غير التجاري. | [تحميل](https://github.com/tareknahas85-star/Nerve/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLOkqkpyhDN_E) |
 | <img src="assets/icons/picsense.png" width="48" alt=""><br>[**PicSense**](https://github.com/tareknahas85-star/PicSense) | فرز صور لويندوز: Gemini بيقترح شو تحتفظ فيه، والمكرر بينكشف على جهازك، وما بينحذف شي بلا موافقتك. | [تحميل](https://github.com/tareknahas85-star/PicSense/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLJ5bt89YPtHk) |
 
 ### تطبيقات أندرويد
@@ -77,8 +77,8 @@ I run **TaNa Lab**, where I build free tools with public source code for everyda
 
 | المشروع | شو بيعمل | الروابط |
 |:---:|---|---|
-| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | كمبيوتر أوبونتو كامل على كرت SD بحجم 128 جيجا. بيقلع على أي كمبيوتر تقريباً، وملفاتك مشفّرة. | [تحميل](https://github.com/tareknahas85-star/Osborne-OS/releases)<br>[فيديو](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
 | <img src="assets/icons/vixen-os.png" width="48" alt=""><br>[**Vixen OS**](https://github.com/tareknahas85-star/Vixen-OS) | نظام Debian 13 على فلاشة، معه ثعلب مساعد بيتحكم بالنظام عن طريق Gemini، وتراجع بكبسة إذا صار شي غلط. | [تحميل](https://github.com/tareknahas85-star/Vixen-OS/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLerwK-nUUMSI) |
+| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | كمبيوتر أوبونتو كامل على كرت SD بحجم 128 جيجا. بيقلع على أي كمبيوتر تقريباً، وملفاتك مشفّرة. | [تحميل](https://github.com/tareknahas85-star/Osborne-OS/releases)<br>[فيديو](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
 
 ### تواصل معي
 
