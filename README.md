@@ -1,53 +1,88 @@
 <p align="center">
-  <img src="assets/tanalab-profile-banner.png" alt="TaNa Lab — Open-Source Desktop AI, Android Apps & Portable Linux OS" width="100%">
+  <img src="assets/tanalab-profile-banner.png" alt="TaNa Lab. Free tools. Real problems." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@tanalabtech"><img src="https://img.shields.io/badge/YouTube-@tanalabtech-F15A24?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube @tanalabtech"></a>
-  <a href="https://github.com/tareknahas85-star?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-10_Projects-00B4D8?style=for-the-badge&logo=github&logoColor=white" alt="10 Open-Source Projects"></a>
-  <a href="mailto:tareknahas@live.com"><img src="https://img.shields.io/badge/Contact-tareknahas@live.com-0B192C?style=for-the-badge&logo=maildotru&logoColor=F4A261" alt="Email"></a>
+  <a href="https://www.youtube.com/@tanalabtech"><img src="https://img.shields.io/badge/YouTube-@tanalabtech-F15A24?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0B192C" alt="YouTube: @tanalabtech"></a>
+  <a href="https://github.com/tareknahas85-star?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10_projects-00B4D8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B192C" alt="10 projects on GitHub"></a>
 </p>
 
-# Hi, I'm Tarek — Welcome to TaNa Lab
+<p align="center"><a href="#english"><b>English</b></a> &nbsp;·&nbsp; <a href="#arabic"><b>العربية</b></a></p>
 
-I build free, open-source apps that fix everyday problems — desktop AI tools that use your free tiers first, privacy-first Android apps with zero ads or tracking, and portable Linux systems you can carry in your pocket.
+<a name="english"></a>
 
-> **برامج مجانية ومفتوحة المصدر من مختبر TaNa Lab** — كل مشروع معروض مع شرحه بالعربي على قناة اليوتيوب **[@tanalabtech](https://www.youtube.com/@tanalabtech)**.
+## Hi, I'm Tarek 👋
+
+I run **TaNa Lab**, where I build free tools with public source code for everyday problems: AI for your desktop, Android apps with no ads and no tracking, and Linux systems you can carry in your pocket.
+
+### Desktop AI
+
+| Project | What it does | Links |
+|:---:|---|---|
+| <img src="assets/icons/nerve.png" width="48" alt=""><br>[**Nerve**](https://github.com/tareknahas85-star/Nerve) | AI studio for Windows and Linux: chat, images, video, audio and full projects in one place. It uses free models and your own accounts before any paid key. Free for non-commercial use. | [Download](https://github.com/tareknahas85-star/Nerve/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLOkqkpyhDN_E) |
+| <img src="assets/icons/alto-ai.png" width="48" alt=""><br>[**Alto AI**](https://github.com/tareknahas85-star/alto-ai) | AI agent for Windows and Ubuntu. It plans the work, does it, checks the result, and asks you before anything sensitive. | [Download](https://github.com/tareknahas85-star/alto-ai/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLYxfE-BY1WZ8) |
+| <img src="assets/icons/picsense.png" width="48" alt=""><br>[**PicSense**](https://github.com/tareknahas85-star/PicSense) | Photo sorting for Windows. Gemini suggests what to keep, duplicates are found on your own PC, and nothing is deleted without your OK. | [Download](https://github.com/tareknahas85-star/PicSense/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLJ5bt89YPtHk) |
+
+### Android apps
+
+| Project | What it does | Links |
+|:---:|---|---|
+| <img src="assets/icons/jeebty.png" width="48" alt=""><br>[**Jeebty**](https://github.com/tareknahas85-star/jeebty) | Expense tracker for Syrian pounds and dollars: budget envelopes, exchange at your real rate, live dollar rate, and expenses by photo or voice. | [Download](https://github.com/tareknahas85-star/jeebty/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLJmf7gtkFeW8) |
+| <img src="assets/icons/studybuddy.png" width="48" alt=""><br>[**StudyBuddy**](https://github.com/tareknahas85-star/studybuddy) | Arabic study companion for kids. Photograph a textbook page and it becomes a step-by-step lesson with practice and a final test. | [Download](https://github.com/tareknahas85-star/studybuddy/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLHJcXfNrbOl4) |
+| <img src="assets/icons/family-guardian.png" width="48" alt=""><br>[**Family Guardian**](https://github.com/tareknahas85-star/family-guardian) | Parental control in one app for both phones: screen time, app limits, location and SOS. The child always knows it is on. | [Download](https://github.com/tareknahas85-star/family-guardian/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLZfh_GH_DO60) |
+| <img src="assets/icons/hush.png" width="48" alt=""><br>[**Hush**](https://github.com/tareknahas85-star/Hush) | Call blocker, no root needed. The people you know ring, strangers bounce. Works with a [shared spam list](https://github.com/tareknahas85-star/block-number-data). | [Download](https://github.com/tareknahas85-star/Hush/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLSWzjjKqjh0U) |
+| <img src="assets/icons/hadiqati.png" width="48" alt=""><br>[**Hadiqati**](https://github.com/tareknahas85-star/hadiqati-android) | For rooftop gardens. Photograph a plant to find out what it is, get care tips, and be reminded to water it. | [Download](https://github.com/tareknahas85-star/hadiqati-android/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLZdO7ODf-1TU) |
+
+### Portable Linux
+
+| Project | What it does | Links |
+|:---:|---|---|
+| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | A full Ubuntu computer on a 128GB SD card. Boots on almost any PC and keeps your files encrypted. | [Download](https://github.com/tareknahas85-star/Osborne-OS/releases)<br>[Video](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
+| <img src="assets/icons/vixen-os.png" width="48" alt=""><br>[**Vixen OS**](https://github.com/tareknahas85-star/Vixen-OS) | Debian 13 on a USB stick, with a fox assistant that runs the system through Gemini and one-click rollback if something breaks. | [Download](https://github.com/tareknahas85-star/Vixen-OS/releases/latest)<br>[Video](https://www.youtube.com/playlist?list=PLerwK-nUUMSI) |
+
+### Say hi
+
+- **YouTube:** [@tanalabtech](https://www.youtube.com/@tanalabtech), walkthroughs in Levantine Arabic, plus [one-minute shorts](https://www.youtube.com/playlist?list=PLPAFtabwQze8)
+- **Email:** [tareknahas@live.com](mailto:tareknahas@live.com)
 
 ---
 
-### 🧠 Desktop AI & Tools
+<a name="arabic"></a>
 
-| Icon | Project | What it does | Links |
-| :---: | :--- | :--- | :--- |
-| <img src="assets/icons/nerve.png" width="44" alt="Nerve AI"> | **[Nerve](https://github.com/tareknahas85-star/Nerve)** | Universal Desktop AI Studio for Windows & Linux — 5 dendrites, Orchestrator, Axon, free models first before paid tiers. | [Releases](https://github.com/tareknahas85-star/Nerve/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLOkqkpyhDN_E) |
-| <img src="assets/icons/alto-ai.png" width="44" alt="Alto AI"> | **[Alto AI](https://github.com/tareknahas85-star/Alto-AI)** | Unified desktop AI agent + Android companion. Smart routing picks the right model (free first) with automatic failover and Arabic-first voice. | [Releases](https://github.com/tareknahas85-star/Alto-AI/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLYxfE-BY1WZ8) |
-| <img src="assets/icons/picsense.png" width="44" alt="PicSense"> | **[PicSense](https://github.com/tareknahas85-star/PicSense)** | Smart photo triage for Windows — Gemini-assisted review, 100% local duplicate detection, and safe Recycle Bin cleanup. | [Releases](https://github.com/tareknahas85-star/PicSense/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLJ5bt89YPtHk) |
+<div dir="rtl">
 
----
+## أهلاً، أنا طارق 👋
 
-### 📱 Privacy-First Android Apps (No Ads · No Tracking)
+عندي **TaNa Lab**، وبعمل فيه أدوات مجانية وكودها منشور لمشاكل كل يوم: ذكاء اصطناعي لكمبيوترك، وتطبيقات أندرويد بلا إعلانات وبلا تتبّع، وأنظمة لينكس بتحملها بجيبتك.
 
-| Icon | Project | What it does | Links |
-| :---: | :--- | :--- | :--- |
-| <img src="assets/icons/jeebty.png" width="44" alt="Jeebty"> | **[Jeebty (جيبتي)](https://github.com/tareknahas85-star/jeebty)** | Expense tracker built for SYP & USD — budget envelopes, real-rate currency exchange, live rate, receipt scanning, and voice entry. | [APK](https://github.com/tareknahas85-star/jeebty/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLJmf7gtkFeW8) |
-| <img src="assets/icons/studybuddy.png" width="44" alt="StudyBuddy"> | **[StudyBuddy](https://github.com/tareknahas85-star/studybuddy)** | Arabic kids study companion — snap textbook pages to turn them into interactive lessons, touch scratchpad, 100% mastery exam, parent PIN, zero ads. | [APK](https://github.com/tareknahas85-star/studybuddy/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLHJcXfNrbOl4) |
-| <img src="assets/icons/family-guardian.png" width="44" alt="Family Guardian"> | **[Family Guardian](https://github.com/tareknahas85-star/family-guardian)** | Ethical parental control — one APK for both Parent & Child modes paired with a 6-letter code. The child always sees it's active; zero sneaking. | [APK](https://github.com/tareknahas85-star/family-guardian/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLZfh_GH_DO60) |
-| <img src="assets/icons/hush.png" width="44" alt="Hush"> | **[Hush](https://github.com/tareknahas85-star/Hush)** | Open-source call blocker without root — people you know ring, strangers bounce. Supports wildcard ranges and the shared [block-number-data](https://github.com/tareknahas85-star/block-number-data) spam list. | [APK](https://github.com/tareknahas85-star/Hush/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLSWzjjKqjh0U) |
-| <img src="assets/icons/hadiqati.png" width="44" alt="Hadiqati"> | **[Hadiqati (حديقتي)](https://github.com/tareknahas85-star/hadiqati-android)** | Built for rooftop gardens — snap a photo of a plant to identify it, diagnose leaf issues, and schedule watering reminders. | [APK](https://github.com/tareknahas85-star/hadiqati-android/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLZdO7ODf-1TU) |
+### ذكاء اصطناعي لسطح المكتب
 
----
+| المشروع | شو بيعمل | الروابط |
+|:---:|---|---|
+| <img src="assets/icons/nerve.png" width="48" alt=""><br>[**Nerve**](https://github.com/tareknahas85-star/Nerve) | استوديو ذكاء اصطناعي لويندوز ولينكس: محادثة وصور وفيديو وصوت ومشاريع كاملة بمكان واحد. بيستعمل المجاني وحساباتك قبل أي مفتاح مدفوع. مجاني للاستخدام غير التجاري. | [تحميل](https://github.com/tareknahas85-star/Nerve/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLOkqkpyhDN_E) |
+| <img src="assets/icons/alto-ai.png" width="48" alt=""><br>[**Alto AI**](https://github.com/tareknahas85-star/alto-ai) | وكيل ذكي لويندوز وأوبونتو: بيخطط، بينفّذ، بيفحص النتيجة، وبيسألك قبل أي شي حساس. | [تحميل](https://github.com/tareknahas85-star/alto-ai/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLYxfE-BY1WZ8) |
+| <img src="assets/icons/picsense.png" width="48" alt=""><br>[**PicSense**](https://github.com/tareknahas85-star/PicSense) | فرز صور لويندوز: Gemini بيقترح شو تحتفظ فيه، والمكرر بينكشف على جهازك، وما بينحذف شي بلا موافقتك. | [تحميل](https://github.com/tareknahas85-star/PicSense/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLJ5bt89YPtHk) |
 
-### 💾 Portable Linux OS
+### تطبيقات أندرويد
 
-| Icon | Project | What it does | Links |
-| :---: | :--- | :--- | :--- |
-| <img src="assets/icons/osborne-os.png" width="44" alt="Osborne OS"> | **[Osborne OS](https://github.com/tareknahas85-star/Osborne-OS)** | Turn a 128GB SD card into a full encrypted Ubuntu desktop — hybrid BIOS + UEFI boot, lightweight Openbox UI, LUKS encryption. | [Releases](https://github.com/tareknahas85-star/Osborne-OS/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
-| <img src="assets/icons/vixen-os.png" width="44" alt="Vixen OS"> | **[Vixen OS](https://github.com/tareknahas85-star/Vixen-OS)** | Portable Debian 13 desktop on any USB stick — bilingual Arabic/English, hybrid BIOS + UEFI boot, carry your workspace anywhere. | [Releases](https://github.com/tareknahas85-star/Vixen-OS/releases/latest) · [YouTube](https://www.youtube.com/playlist?list=PLerwK-nUUMSI) |
+| المشروع | شو بيعمل | الروابط |
+|:---:|---|---|
+| <img src="assets/icons/jeebty.png" width="48" alt=""><br>[**Jeebty**](https://github.com/tareknahas85-star/jeebty)<br>جيبتي | مصاريفك بالليرة والدولار: ظروف للميزانية، تصريف بسعرك الفعلي، سعر دولار حي، وتسجيل المصروف بالصورة أو بالصوت. | [تحميل](https://github.com/tareknahas85-star/jeebty/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLJmf7gtkFeW8) |
+| <img src="assets/icons/studybuddy.png" width="48" alt=""><br>[**StudyBuddy**](https://github.com/tareknahas85-star/studybuddy) | رفيق دراسة عربي للأولاد: صوّر صفحة من الكتاب، بتصير درس خطوة بخطوة مع تدريب وامتحان بالآخر. | [تحميل](https://github.com/tareknahas85-star/studybuddy/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLHJcXfNrbOl4) |
+| <img src="assets/icons/family-guardian.png" width="48" alt=""><br>[**Family Guardian**](https://github.com/tareknahas85-star/family-guardian) | رقابة أبوية بتطبيق واحد للجهازين: وقت الشاشة، حدود التطبيقات، الموقع، وزر استغاثة. والولد دايماً بيعرف إنه شغّال. | [تحميل](https://github.com/tareknahas85-star/family-guardian/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLZfh_GH_DO60) |
+| <img src="assets/icons/hush.png" width="48" alt=""><br>[**Hush**](https://github.com/tareknahas85-star/Hush) | حاجب مكالمات بلا روت: اللي بتعرفه بيرن، والغريب بيرجع. ومعه [لستة سبام مشتركة](https://github.com/tareknahas85-star/block-number-data). | [تحميل](https://github.com/tareknahas85-star/Hush/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLSWzjjKqjh0U) |
+| <img src="assets/icons/hadiqati.png" width="48" alt=""><br>[**Hadiqati**](https://github.com/tareknahas85-star/hadiqati-android)<br>حديقتي | لحدائق السطوح: صوّر النبتة واعرف شو هي، وخود نصائح للعناية، وبيذكّرك تسقيها. | [تحميل](https://github.com/tareknahas85-star/hadiqati-android/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLZdO7ODf-1TU) |
 
----
+### لينكس محمول
 
-### 🎬 Watch & Say Hi
+| المشروع | شو بيعمل | الروابط |
+|:---:|---|---|
+| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | كمبيوتر أوبونتو كامل على كرت SD بحجم 128 جيجا. بيقلع على أي كمبيوتر تقريباً، وملفاتك مشفّرة. | [تحميل](https://github.com/tareknahas85-star/Osborne-OS/releases)<br>[فيديو](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
+| <img src="assets/icons/vixen-os.png" width="48" alt=""><br>[**Vixen OS**](https://github.com/tareknahas85-star/Vixen-OS) | نظام Debian 13 على فلاشة، معه ثعلب مساعد بيتحكم بالنظام عن طريق Gemini، وتراجع بكبسة إذا صار شي غلط. | [تحميل](https://github.com/tareknahas85-star/Vixen-OS/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLerwK-nUUMSI) |
 
-- **YouTube (Levantine Arabic walkthroughs & demos):** [@tanalabtech](https://www.youtube.com/@tanalabtech) · [⚡ Quick Shorts](https://www.youtube.com/playlist?list=PLPAFtabwQze8)
-- **Email:** tareknahas@live.com
+### تواصل معي
+
+- **يوتيوب:** [قناة TaNa Lab](https://www.youtube.com/@tanalabtech)، شروحات باللهجة الشامية، ومعها [مشاريع بدقيقة](https://www.youtube.com/playlist?list=PLPAFtabwQze8)
+- **إيميل:** [tareknahas@live.com](mailto:tareknahas@live.com)
+
+</div>
