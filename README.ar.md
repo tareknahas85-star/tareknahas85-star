@@ -32,7 +32,7 @@
 
 | المشروع | شو بيعمل | الروابط |
 |:---:|---|---|
-| <img src="assets/icons/alto-ai.png" width="48" alt=""><br>[**Alto AI**](https://github.com/tareknahas85-star/alto-ai) | وكيل ذكي لويندوز وأوبونتو: بيخطط، بينفّذ، بيفحص النتيجة، وبيسألك قبل أي شي حساس. | [تحميل](https://github.com/tareknahas85-star/alto-ai/releases/latest) |
+| <img src="assets/icons/alto-ai.png" width="48" alt=""><br>[**Alto AI**](https://github.com/tareknahas85-star/alto-ai) | وكيل ذكي لويندوز وأوبونتو: بيخطط، بينفّذ، بيفحص النتيجة، وبيسألك قبل أي شي حساس. | [تحميل](https://github.com/tareknahas85-star/alto-ai/releases/latest)<br>[فيديو](https://www.youtube.com/shorts/AYkSSkHunvI) |
 | <img src="assets/icons/nerve.png" width="48" alt=""><br>[**Nerve**](https://github.com/tareknahas85-star/Nerve) | استوديو ذكاء اصطناعي لويندوز ولينكس: محادثة وصور وفيديو وصوت ومشاريع كاملة بمكان واحد. بيستعمل المجاني وحساباتك قبل أي مفتاح مدفوع. مجاني للاستخدام غير التجاري. | [تحميل](https://github.com/tareknahas85-star/Nerve/releases/latest) |
 | <img src="assets/icons/picsense.png" width="48" alt=""><br>[**PicSense**](https://github.com/tareknahas85-star/PicSense) | فرز صور لويندوز: Gemini بيقترح شو تحتفظ فيه، والمكرر بينكشف على جهازك، وما بينحذف شي بلا موافقتك. | [تحميل](https://github.com/tareknahas85-star/PicSense/releases/latest) |
 
@@ -40,22 +40,22 @@
 
 | المشروع | شو بيعمل | الروابط |
 |:---:|---|---|
-| <img src="assets/icons/jeebty.png" width="48" alt=""><br>[**Jeebty**](https://github.com/tareknahas85-star/jeebty)<br>جيبتي | مصاريفك بالليرة والدولار: ظروف للميزانية، تصريف بسعرك الفعلي، سعر دولار حي، وتسجيل المصروف بالصورة أو بالصوت. | [تحميل](https://github.com/tareknahas85-star/jeebty/releases/latest) |
+| <img src="assets/icons/jeebty.png" width="48" alt=""><br>[**Jeebty**](https://github.com/tareknahas85-star/jeebty)<br>جيبتي | مصاريفك بالليرة والدولار: ظروف للميزانية، تصريف بسعرك الفعلي، سعر دولار حي، وتسجيل المصروف بالصورة أو بالصوت. | [تحميل](https://github.com/tareknahas85-star/jeebty/releases/latest)<br>[فيديو](https://www.youtube.com/shorts/SqNc14jRTQA) |
 | <img src="assets/icons/studybuddy.png" width="48" alt=""><br>[**StudyBuddy**](https://github.com/tareknahas85-star/studybuddy) | رفيق دراسة عربي للأولاد: صوّر صفحة من الكتاب، بتصير درس خطوة بخطوة مع تدريب وامتحان بالآخر. | [تحميل](https://github.com/tareknahas85-star/studybuddy/releases/latest) |
 | <img src="assets/icons/family-guardian.png" width="48" alt=""><br>[**Family Guardian**](https://github.com/tareknahas85-star/family-guardian) | رقابة أبوية بتطبيق واحد للجهازين: وقت الشاشة، حدود التطبيقات، الموقع، وزر استغاثة. والولد دايماً بيعرف إنه شغّال. | [تحميل](https://github.com/tareknahas85-star/family-guardian/releases/latest) |
-| <img src="assets/icons/hush.png" width="48" alt=""><br>[**Hush**](https://github.com/tareknahas85-star/Hush) | حاجب مكالمات بلا روت: اللي بتعرفه بيرن، والغريب بيرجع. ومعه [لستة سبام مشتركة](https://github.com/tareknahas85-star/block-number-data). | [تحميل](https://github.com/tareknahas85-star/Hush/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLSWzjjKqjh0U) |
-| <img src="assets/icons/hadiqati.png" width="48" alt=""><br>[**Hadiqati**](https://github.com/tareknahas85-star/hadiqati-android)<br>حديقتي | لحدائق السطوح: صوّر النبتة واعرف شو هي، وخود نصائح للعناية، وبيذكّرك تسقيها. | [تحميل](https://github.com/tareknahas85-star/hadiqati-android/releases/latest)<br>[فيديو](https://www.youtube.com/playlist?list=PLZdO7ODf-1TU) |
+| <img src="assets/icons/hush.png" width="48" alt=""><br>[**Hush**](https://github.com/tareknahas85-star/Hush) | حاجب مكالمات بلا روت: اللي بتعرفه بيرن، والغريب بيرجع. ومعه [لستة سبام مشتركة](https://github.com/tareknahas85-star/block-number-data). | [تحميل](https://github.com/tareknahas85-star/Hush/releases/latest) |
+| <img src="assets/icons/hadiqati.png" width="48" alt=""><br>[**Hadiqati**](https://github.com/tareknahas85-star/hadiqati-android)<br>حديقتي | لحدائق السطوح: صوّر النبتة واعرف شو هي، وخود نصائح للعناية، وبيذكّرك تسقيها. | [تحميل](https://github.com/tareknahas85-star/hadiqati-android/releases/latest) |
 
 ### لينكس محمول
 
 | المشروع | شو بيعمل | الروابط |
 |:---:|---|---|
 | <img src="assets/icons/vixen-os.png" width="48" alt=""><br>[**Vixen OS**](https://github.com/tareknahas85-star/Vixen-OS) | نظام Debian 13 على فلاشة، معه ثعلب مساعد بيتحكم بالنظام عن طريق Gemini، وتراجع بكبسة إذا صار شي غلط. | [تحميل](https://github.com/tareknahas85-star/Vixen-OS/releases/latest) |
-| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | كمبيوتر أوبونتو كامل على كرت SD (32 غيغا أو أكتر). بيقلع على أي كمبيوتر تقريباً، وملفاتك مشفّرة. | [تحميل](https://github.com/tareknahas85-star/Osborne-OS/releases)<br>[فيديو](https://www.youtube.com/playlist?list=PLKVCo2bD6tZ0) |
+| <img src="assets/icons/osborne-os.png" width="48" alt=""><br>[**Osborne OS**](https://github.com/tareknahas85-star/Osborne-OS) | كمبيوتر أوبونتو كامل على كرت SD (32 غيغا أو أكتر). بيقلع على أي كمبيوتر تقريباً، وملفاتك مشفّرة. | [تحميل](https://github.com/tareknahas85-star/Osborne-OS/releases) |
 
 ### تواصل معي
 
-- **يوتيوب:** [قناة TaNa Lab](https://www.youtube.com/@tanalabtech)، شروحات باللهجة الشامية، ومعها [مشاريع بدقيقة](https://www.youtube.com/playlist?list=PLPAFtabwQze8)
+- **يوتيوب:** [قناة TaNa Lab](https://www.youtube.com/@tanalabtech)، شروحات باللهجة الشامية، ومعها [مشاريع بدقيقة](https://www.youtube.com/@tanalabtech/shorts)
 - **إيميل:** [tareknahas@live.com](mailto:tareknahas@live.com)
 
 </div>
