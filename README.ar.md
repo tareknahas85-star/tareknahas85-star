@@ -40,7 +40,7 @@
 
 | المشروع | شو بيعمل | الروابط |
 |:---:|---|---|
-| <img src="assets/icons/jeebty.png" width="48" alt=""><br>[**Jeebty**](https://github.com/tareknahas85-star/jeebty)<br>جيبتي | مصاريفك بالليرة والدولار: ظروف للميزانية، تصريف بسعرك الفعلي، سعر دولار حي، وتسجيل المصروف بالصورة أو بالصوت. | [تحميل](https://github.com/tareknahas85-star/jeebty/releases/latest) |
+| <img src="assets/icons/jeebty.png" width="48" alt=""><br>[**Jeebty**](https://github.com/tareknahas85-star/jeebty)<br>جيبتي | مصاريفك بالليرة والدولار: ظروف للميزانية، تصريف بسعرك الفعلي، سعر دولار حي، وتسجيل المصروف بالصورة أو بالصوت. | [تحميل](https://github.com/tareknahas85-star/jeebty/releases/latest)<br>[فيديو](https://www.youtube.com/shorts/zKwF34tT2rs) |
 | <img src="assets/icons/studybuddy.png" width="48" alt=""><br>[**StudyBuddy**](https://github.com/tareknahas85-star/studybuddy) | رفيق دراسة عربي للأولاد: صوّر صفحة من الكتاب، بتصير درس خطوة بخطوة مع تدريب وامتحان بالآخر. | [تحميل](https://github.com/tareknahas85-star/studybuddy/releases/latest) |
 | <img src="assets/icons/family-guardian.png" width="48" alt=""><br>[**Family Guardian**](https://github.com/tareknahas85-star/family-guardian) | رقابة أبوية بتطبيق واحد للجهازين: وقت الشاشة، حدود التطبيقات، الموقع، وزر استغاثة. والولد دايماً بيعرف إنه شغّال. | [تحميل](https://github.com/tareknahas85-star/family-guardian/releases/latest) |
 | <img src="assets/icons/hush.png" width="48" alt=""><br>[**Hush**](https://github.com/tareknahas85-star/Hush) | حاجب مكالمات بلا روت: اللي بتعرفه بيرن، والغريب بيرجع. ومعه [لستة سبام مشتركة](https://github.com/tareknahas85-star/block-number-data). | [تحميل](https://github.com/tareknahas85-star/Hush/releases/latest) |
