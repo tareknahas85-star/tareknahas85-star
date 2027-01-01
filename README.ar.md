@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@tanalabtech"><img src="https://img.shields.io/badge/YouTube-@tanalabtech-F15A24?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0B192C" alt="YouTube: @tanalabtech"></a>
-  <a href="https://github.com/tareknahas85-star?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10_projects-00B4D8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B192C" alt="10 projects on GitHub"></a>
+  <a href="https://github.com/tareknahas85-star?tab=repositories"><img src="https://img.shields.io/badge/GitHub-11_projects-00B4D8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B192C" alt="11 projects on GitHub"></a>
 </p>
 
 <p align="center">
@@ -45,6 +45,7 @@
 | <img src="assets/icons/family-guardian.png" width="48" alt=""><br>[**Family Guardian**](https://github.com/tareknahas85-star/family-guardian) | رقابة أبوية بتطبيق واحد للجهازين: وقت الشاشة، حدود التطبيقات، الموقع، وزر استغاثة. والولد دايماً بيعرف إنه شغّال. | [تحميل](https://github.com/tareknahas85-star/family-guardian/releases/latest) |
 | <img src="assets/icons/hush.png" width="48" alt=""><br>[**Hush**](https://github.com/tareknahas85-star/Hush) | حاجب مكالمات بلا روت: اللي بتعرفه بيرن، والغريب بيرجع. ومعه [لستة سبام مشتركة](https://github.com/tareknahas85-star/block-number-data). | [تحميل](https://github.com/tareknahas85-star/Hush/releases/latest) |
 | <img src="assets/icons/hadiqati.png" width="48" alt=""><br>[**Hadiqati**](https://github.com/tareknahas85-star/hadiqati-android)<br>حديقتي | لحدائق السطوح: صوّر النبتة واعرف شو هي، وخود نصائح للعناية، وبيذكّرك تسقيها. | [تحميل](https://github.com/tareknahas85-star/hadiqati-android/releases/latest) |
+| <img src="assets/icons/nikkal.png" width="48" alt=""><br>[**Nikkal**](https://github.com/tareknahas85-star/nikkal)<br>نيكال | مشغّل موسيقى بلا إعلانات وبلا تتبّع: أغاني موبايلك و Google Drive، وراديو وبودكاست، وكلمات متزامنة، وقوائم على قد مزاجك. | [تحميل](https://github.com/tareknahas85-star/nikkal/releases/latest) |
 
 ### لينكس محمول
 

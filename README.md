@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@tanalabtech"><img src="https://img.shields.io/badge/YouTube-@tanalabtech-F15A24?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0B192C" alt="YouTube: @tanalabtech"></a>
-  <a href="https://github.com/tareknahas85-star?tab=repositories"><img src="https://img.shields.io/badge/GitHub-10_projects-00B4D8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B192C" alt="10 projects on GitHub"></a>
+  <a href="https://github.com/tareknahas85-star?tab=repositories"><img src="https://img.shields.io/badge/GitHub-11_projects-00B4D8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B192C" alt="11 projects on GitHub"></a>
 </p>
 
 <p align="center" dir="rtl">أدوات مجانية وكودها منشور لمشاكل كل يوم: ذكاء اصطناعي لكمبيوترك، وتطبيقات أندرويد، ولينكس بجيبتك.</p>
@@ -45,6 +45,7 @@ I run **TaNa Lab**, where I build free tools with public source code for everyda
 | <img src="assets/icons/family-guardian.png" width="48" alt=""><br>[**Family Guardian**](https://github.com/tareknahas85-star/family-guardian) | Parental control in one app for both phones: screen time, app limits, location and SOS. The child always knows it is on. | [Download](https://github.com/tareknahas85-star/family-guardian/releases/latest) |
 | <img src="assets/icons/hush.png" width="48" alt=""><br>[**Hush**](https://github.com/tareknahas85-star/Hush) | Call blocker, no root needed. The people you know ring, strangers bounce. Works with a [shared spam list](https://github.com/tareknahas85-star/block-number-data). | [Download](https://github.com/tareknahas85-star/Hush/releases/latest) |
 | <img src="assets/icons/hadiqati.png" width="48" alt=""><br>[**Hadiqati**](https://github.com/tareknahas85-star/hadiqati-android) | For rooftop gardens. Photograph a plant to find out what it is, get care tips, and be reminded to water it. | [Download](https://github.com/tareknahas85-star/hadiqati-android/releases/latest) |
+| <img src="assets/icons/nikkal.png" width="48" alt=""><br>[**Nikkal**](https://github.com/tareknahas85-star/nikkal) | Music player with no ads and no tracking: songs on your phone and Google Drive, radio, podcasts, synced lyrics, and playlists that fit your mood. | [Download](https://github.com/tareknahas85-star/nikkal/releases/latest) |
 
 ### Portable Linux
 
